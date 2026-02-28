@@ -1,0 +1,8 @@
+metric_name,metric_value,scope,window,sample_size,method,evidence_path,status
+core_p95_ms,"6000 -> 4200",internal_benchmark,PLACEHOLDER,PLACEHOLDER,"serial_vs_parallel_latency_comparison","docs/project/ringconn-context-perf-outline.zh.md",CONFIRMED
+memory_usage_change,"-45%",internal_benchmark,PLACEHOLDER,PLACEHOLDER,"peak_memory_comparison_under_fixed_load","docs/project/ringconn-context-perf-outline.zh.md",CONFIRMED
+benchmark_window,PLACEHOLDER,internal_benchmark,PLACEHOLDER,PLACEHOLDER,"time_window_definition_pending","docs/project/metric-dictionary.md",PLACEHOLDER
+benchmark_sample_size,PLACEHOLDER,internal_benchmark,PLACEHOLDER,PLACEHOLDER,"dataset_counting_rule_pending","docs/project/metric-dictionary.md",PLACEHOLDER
+concurrency_buckets,PLACEHOLDER,internal_benchmark,PLACEHOLDER,PLACEHOLDER,"bucket_design_pending","docs/project/metric-dictionary.md",PLACEHOLDER
+stats_script_path,PLACEHOLDER,internal_benchmark,PLACEHOLDER,PLACEHOLDER,"script_traceability_pending","docs/project/metric-dictionary.md",PLACEHOLDER
+fallback_trigger_rate,PLACEHOLDER,internal_benchmark,PLACEHOLDER,PLACEHOLDER,"low_confidence_trigger_rule_pending","docs/project/metric-dictionary.md",PLACEHOLDER

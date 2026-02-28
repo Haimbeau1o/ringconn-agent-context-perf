@@ -1,0 +1,11 @@
+defaults:
+  concurrency: 10
+  repeat: 3
+  timeout_ms: 8000
+  random_seed: 42
+
+modes:
+  serial:
+    description: "Fetch three context sources one by one"
+  parallel:
+    description: "Fan-out three context sources and reduce with conflict resolution"
